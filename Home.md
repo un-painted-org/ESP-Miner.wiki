@@ -1,0 +1,66 @@
+>***
+>Customized firmware for the Lucky Miner LV07
+>
+>  **Only works with Lucky Miner LV07!**
+>
+>***
+
+
+> Lucky Miner LV06: Web Flasher is also prepared for the LV06 
+
+## Welcome
+
+Have you had enough of secret firmware? Here you can find open source firmware for the Lucky Miner LV07, based on the official ESP-Miner!
+
+## Support / Discussions
+
+German thread:  [Lucky Miner LV07 - Firmware gesucht](https://bitcointalk.org/index.php?topic=5521980.0)
+
+English thread: [Lucky Miner LV07 - Firmware wanted](https://bitcointalk.org/index.php?topic=5521984.0)
+
+@ https://bitcointalk.org/
+ 
+## Releases 
+https://github.com/un-painted-org/ESP-Miner/releases/  ![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/un-painted-org/esp-miner/total?color=gold)
+
+
+(History: The first development branch was based on firmware customized by TCH: https://github.com/un-painted/ESP-Miner-TCH/ )
+
+## Credits
+Thanks to @skot and @TinyChipHub for disclosing the entire source code. And thanks to @WantClue for the Web Flasher.
+
+## Donations (BTC only)
+
+To support the bitaxe developers: https://bitaxe.org/#donation
+
+If you have freed your Lucky Miner with my customized firmware: 
+* ```
+  bc1qfxp9rgaxftfshe4t0w0pm3akzn4gn8tkkstx2e
+  ```   
+* https://blockstream.info/address/bc1qfxp9rgaxftfshe4t0w0pm3akzn4gn8tkkstx2e
+
+## Flashing instructions
+
+> If you switch from v2.3.3-TCH-LV07 to this firmware, ota flashing with the `esp-miner.bin` and `www.bin` is possible, as the cvs file is compatible.
+
+**Attention: The LV07 must be flashed with a USB-UART adapter** (e.g. a CP2104) via the JTAG pins of the ESP32 microcontroller on the PCB. You will also need a few dupont cables (male-female). Or buy a [clamp from Aliexpress](https://github.com/un-painted-org/ESP-Miner/wiki/Lucky-Clamp-for-Lucky-Miner-LV06).
+
+### Option 1: Web Flasher
+
+https://un-painted-org.github.io/bitaxe-web-flasher/
+
+### Option 2: bitaxetool
+
+https://osmu.wiki/axeos/install-onto-bitaxe/#2-bitaxetool
+
+Flash your LV07 miner: 
+```
+bitaxetool /dev/ttyUSB0 -f esp-miner-factory-lv07-v2.4.5_LV07-v1.0.bin
+``` 
+
+or with your custom cvs-file:
+```
+bitaxetool /dev/ttyUSB0 -c config-lv07.cvs -f esp-miner-factory-lv07-v2.4.5_LV07-v1.0.bin
+``` 
+(device may be different on your machine)
+
