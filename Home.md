@@ -32,7 +32,7 @@ https://github.com/un-painted-org/ESP-Miner/releases/  ![GitHub Downloads (all a
 (History: The first development branch was based on firmware customized by TCH: https://github.com/un-painted/ESP-Miner-TCH/ )
 
 ## Credits
-Thanks to @skot and @TinyChipHub for disclosing the entire source code. And thanks to @WantClue for the Web Flasher.
+Thanks to [@skot](https://github.com/skot/) and [@TinyChipHub](https://github.com/TinyChipHub/) for disclosing the entire source code. And thanks to [@WantClue](https://github.com/WantClue) for the Web Flasher.
 
 ## Donations (BTC only)
 
