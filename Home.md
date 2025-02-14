@@ -15,7 +15,7 @@ Wenn du lieber eine Anleitung auf Deutsch hast: https://github.com/un-painted-or
 My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06 with [my LV06 Release](https://github.com/un-painted-org/ESP-Miner/releases/tag/v2.6.0b1). Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
 
 ### Looking for **Lucky Miner LV08**? 
-Please also take a look at https://github.com/mrbonkerz/ESP-Miner-LVXX
+Please take a look at https://github.com/mrbonkerz/ESP-Miner-LVXX
 
 ## Support / Discussions
 
