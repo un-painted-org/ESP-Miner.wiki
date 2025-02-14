@@ -9,6 +9,8 @@
 
 Have you had enough of secret firmware? Here you can find open source firmware for the Lucky Miner LV07, based on the official ESP-Miner!
 
+Wenn du lieber eine Anleitung auf Deutsch hast: https://github.com/un-painted-org/ESP-Miner/wiki/Anleitung-(German)
+
 ## Lucky Miner LV06 and LV08
 
 Looking for **Lucky Miner LV06**?: 
