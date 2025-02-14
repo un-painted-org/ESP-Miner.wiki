@@ -5,12 +5,17 @@
 >
 >***
 
-
-> Lucky Miner LV06: Web Flasher is also prepared for the LV06 
-
 ## Welcome
 
 Have you had enough of secret firmware? Here you can find open source firmware for the Lucky Miner LV07, based on the official ESP-Miner!
+
+## Lucky Miner LV06 and LV08
+
+Looking for **Lucky Miner LV06**?: 
+My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06. Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
+
+Looking for **Lucky Miner LV08**?:
+Please also take a look at https://github.com/mrbonkerz/ESP-Miner-LVXX
 
 ## Support / Discussions
 
