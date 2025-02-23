@@ -2,6 +2,7 @@ An der Anleitung kann ich mal arbeiten ;) Aber warum warten?
 
 ## Flashing
 
+> [!NOTE]
 > Wenn Du von v2.3.3-TCH-LV07 zu dieser Firmware wechselst, ist OTA-Flashing mit `esp-miner.bin` und `www.bin` möglich, da die cvs-Datei kompatibel ist. Das Update kann also übers das AxeOS-Menu *Settings* gemacht werden.
 
 Kurz gefasst:
