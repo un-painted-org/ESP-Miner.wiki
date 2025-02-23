@@ -1,9 +1,9 @@
->***
->Customized firmware for the Lucky Miner LV07
+> [!CAUTION]
+> Customized firmware for the Lucky Miner LV07
 >
->  **Only works with Lucky Miner LV07!**
+> Only works with Lucky Miner LV07!
 >
->***
+
 
 ## Welcome
 
@@ -11,12 +11,12 @@ Have you had enough of secret firmware? Here you can find open source firmware f
 
 Wenn du lieber eine Anleitung auf Deutsch hast: https://github.com/un-painted-org/ESP-Miner/wiki/Anleitung-(German)
 
-> [!TIP]
+> [!NOTE]
 > **Looking for Lucky Miner LV06?**
 >
 > My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06 with [my LV06 Release](https://github.com/un-painted-org/ESP-Miner/releases/tag/v2.6.0b1). Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
 
-> [!TIP]
+> [!NOTE]
 > **Looking for Lucky Miner LV08?**
 >
 > Please take a look at https://github.com/mrbonkerz/ESP-Miner-LVXX
