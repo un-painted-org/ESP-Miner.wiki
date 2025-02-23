@@ -11,11 +11,15 @@ Have you had enough of secret firmware? Here you can find open source firmware f
 
 Wenn du lieber eine Anleitung auf Deutsch hast: https://github.com/un-painted-org/ESP-Miner/wiki/Anleitung-(German)
 
-### Looking for **Lucky Miner LV06**? 
-My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06 with [my LV06 Release](https://github.com/un-painted-org/ESP-Miner/releases/tag/v2.6.0b1). Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
+> [!TIP]
+> **Looking for Lucky Miner LV06?**
+>
+> My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06 with [my LV06 Release](https://github.com/un-painted-org/ESP-Miner/releases/tag/v2.6.0b1). Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
 
-### Looking for **Lucky Miner LV08**? 
-Please take a look at https://github.com/mrbonkerz/ESP-Miner-LVXX
+> [!TIP]
+> **Looking for Lucky Miner LV08?**
+>
+> Please take a look at https://github.com/mrbonkerz/ESP-Miner-LVXX
 
 ## Support / Discussions
 
@@ -46,6 +50,7 @@ If you have freed your Lucky Miner with my customized firmware:
 
 ## Flashing instructions
 
+> [!NOTE]
 > If you switch from v2.3.3-TCH-LV07 to this firmware, ota flashing with the `esp-miner.bin` and `www.bin` is possible, as the cvs file is compatible.
 
 **Attention: The LV07 must be flashed with a USB-UART adapter** (e.g. a CP2104) via the JTAG pins of the ESP32 microcontroller on the PCB. You will also need a few dupont cables (male-female). Or buy a [clamp from Aliexpress](https://github.com/un-painted-org/ESP-Miner/wiki/Lucky-Clamp-for-Lucky-Miner-LV06).
