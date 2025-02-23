@@ -1,4 +1,4 @@
->
+> [!NOTE]
 > Also works with the LV07, of course
 >  
 
