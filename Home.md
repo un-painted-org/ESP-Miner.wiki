@@ -1,8 +1,6 @@
 > [!CAUTION]
 > Customized firmware for the Lucky Miner LV07
 >
-> Only works with Lucky Miner LV07!
->
 
 
 ## Welcome
@@ -14,7 +12,7 @@ Wenn du lieber eine Anleitung auf Deutsch hast: https://github.com/un-painted-or
 > [!NOTE]
 > **Looking for Lucky Miner LV06?**
 >
-> My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06 with [my LV06 Release](https://github.com/un-painted-org/ESP-Miner/releases/tag/v2.6.0b1). Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
+> My [Web Flasher](https://github.com/un-painted-org/ESP-Miner/wiki#option-1-web-flasher) is also prepared for the LV06 with [my latest LV06 Release](https://github.com/un-painted-org/ESP-Miner/releases/tag/v2.6.0). Please also take a look at https://github.com/matlen67/LuckyMiner-LV06
 
 > [!NOTE]
 > **Looking for Lucky Miner LV08?**
