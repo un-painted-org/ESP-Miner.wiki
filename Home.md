@@ -1,5 +1,5 @@
 > [!CAUTION]
-> Customized firmware for the Lucky Miner LV07
+> Customized firmware for the Lucky Miner LV07 (and LV06)
 >
 
 
