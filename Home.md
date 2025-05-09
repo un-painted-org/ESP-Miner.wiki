@@ -38,9 +38,7 @@ Thanks to [@skot](https://github.com/skot/) and [@TinyChipHub](https://github.co
 
 ## Donations (BTC only)
 
-To support the bitaxe developers: https://bitaxe.org/#donation
-
-If you have freed your Lucky Miner with my customized firmware: 
+If you want to buy me a coffee:
 * ```
   bc1qfxp9rgaxftfshe4t0w0pm3akzn4gn8tkkstx2e
   ```   
