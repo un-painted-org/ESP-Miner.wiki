@@ -51,6 +51,10 @@ If you want to buy me a coffee:
 
 **Attention: The LV07 must be flashed with a USB-UART adapter** (e.g. a CP2104) via the JTAG pins of the ESP32 microcontroller on the PCB. You will also need a few dupont cables (male-female). Or buy a [clamp from Aliexpress](https://github.com/un-painted-org/ESP-Miner/wiki/Lucky-Clamp-for-Lucky-Miner-LV06).
 
+### Preparation
+
+Under Windows, you must install the driver for the CP210x: https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads
+
 ### Option 1: Web Flasher
 
 https://un-painted-org.github.io/bitaxe-web-flasher/

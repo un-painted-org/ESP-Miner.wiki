@@ -7,6 +7,7 @@ An der Anleitung kann ich mal arbeiten ;) Aber warum warten?
 
 Kurz gefasst:
 * USB-Adpater UART (CP2104 oder so ähnlich) auf dem PC installieren, falls nötig. Wenn der USB-Adapter eingesteckt ist, muss ein COM-Port verfügbar sein.
+  * Unter Windows musst du den Treiber für den CP210x installieren: https://www.silabs.com/developer-tools/usb-to-uart-bridge-vcp-drivers?tab=downloads
 * Ground vom Adapter mit Ground vom ESP-Pin verbinden. Dann Adapter-TX mit `P_RX` und Adapter-RX mit `P_TX` übers Kreuz verbinden. Allenfalls mit einer [Klemme](https://github.com/un-painted-org/ESP-Miner/wiki/Lucky-Clamp-for-Lucky-Miner-LV06)
   > Siehe die 6 ESP32-Pins oben links
   > <br/><img src="https://github.com/user-attachments/assets/909fd49b-3617-445c-a3c8-8700189f1844" width="400" > 
